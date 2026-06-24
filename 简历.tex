@@ -1,0 +1,250 @@
+% !TeX program = xelatex
+\documentclass[10pt,a4paper]{ctexart}
+
+% ==================== 基础包 ====================
+\usepackage[a4paper,top=0.72cm,bottom=0.74cm,left=0.84cm,right=0.84cm]{geometry}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{ragged2e}
+\usepackage{eso-pic}
+\usepackage{needspace}
+\usepackage{titlesec}
+
+% ==================== 全局样式 ====================
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\tabcolsep}{2.7pt}
+\linespread{1.02}
+% 统一字号规范：正文、章节标题、条目标题、字段小标题均通过以下宏控制
+\newcommand{\ResumeBodyFont}{\fontsize{11pt}{12pt}\selectfont}
+\newcommand{\ResumeSectionFont}{\fontsize{12.0pt}{13pt}\selectfont\bfseries}
+\newcommand{\ResumeTitleFont}{\ResumeBodyFont\bfseries}
+\newcommand{\ResumeTagFont}{\ResumeBodyFont\bfseries}
+\AtBeginDocument{\ResumeBodyFont}
+\emergencystretch=3em
+
+\hypersetup{colorlinks=true,urlcolor=blue!50!black,linkcolor=black}
+
+\definecolor{MainBlue}{RGB}{55,95,160}
+\definecolor{DarkText}{RGB}{35,35,35}
+\definecolor{LineGray}{RGB}{212,212,212}
+
+\setlist[itemize]{
+    leftmargin=1.8em,
+    itemsep=0.18em,
+    topsep=0.28em,
+    parsep=0pt,
+    partopsep=0pt
+}
+
+% itemize 使用全局正文字号；只通过 itemsep/topsep 控制条目间距
+% ==================== 分块标题 ====================
+\newcommand{\cvsection}[1]{%
+    \Needspace{3\baselineskip}%
+    \vspace{0.68em}%
+    {\ResumeSectionFont\color{black} #1}\par
+    \vspace{-0.45em}%
+    {\color{MainBlue}\rule{\linewidth}{1.45pt}}\par
+    \vspace{0.26em}%
+    \ResumeBodyFont%
+}
+
+% ==================== 小模块分隔 ====================
+\newcommand{\entrydivider}{%
+    \vspace{0.18em}
+    {\color{LineGray}\rule{\linewidth}{0.32pt}}\par
+    \vspace{0.16em}
+}
+
+% ==================== 条目标题 ====================
+\newcommand{\entrytitle}[4]{%
+    \ResumeBodyFont%
+    \begin{tabularx}{\linewidth}{@{}Xr@{}}
+        {\ResumeTitleFont #1} & {\ResumeTitleFont #2} \\
+        #3 & #4
+    \end{tabularx}\par
+}
+
+\newcommand{\entrytitlethree}[3]{%
+    \ResumeBodyFont%
+    \begin{tabularx}{\linewidth}{@{}Xr@{}}
+        {\ResumeTitleFont #1} & {\ResumeTitleFont #2} \\
+        #3 &
+    \end{tabularx}\par
+}
+
+\newcommand{\projecttitle}[2]{%
+    \Needspace{5\baselineskip}%
+    \ResumeBodyFont%
+    \begin{tabularx}{\linewidth}{@{}Xr@{}}
+        {\ResumeTitleFont #1} & #2
+    \end{tabularx}\par
+    \vspace{0.10em}
+}
+
+\newcommand{\subtag}[1]{{\ResumeTagFont #1}}
+\newcommand{\blockgap}{\vspace{0.36em}}
+
+% ==================== 正文 ====================
+\begin{document}
+\color{DarkText}\ResumeBodyFont
+
+\AddToShipoutPictureFG*{%
+  \AtPageUpperLeft{%
+    \hspace*{\dimexpr\paperwidth-0.78cm\relax}%
+    \raisebox{-1.05cm}[0pt][0pt]{%
+      \makebox[0pt][r]{%
+        \includegraphics[height=0.95cm]{西电新标志2.jpg}%
+      }%
+    }%
+  }%
+}
+
+% ==================================================
+% 基本信息
+% ==================================================
+\cvsection{基本信息}
+
+\begin{minipage}[t]{0.80\linewidth}
+    \vspace{0pt}
+    \renewcommand{\arraystretch}{1.05}
+    \begin{tabularx}{\linewidth}{@{}>{\bfseries}lX>{\bfseries}lX@{}}
+        姓名： & 万众举 & 性别： & 男 \\
+        学历： & 硕士 & 年龄： & 24 \\
+        电话： & 177-9579-8861 & 邮箱： & 2456214007@qq.com \\
+        籍贯： & 河南省周口市 & 求职意向： & Java开发工程师 \\
+    \end{tabularx}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.16\linewidth}
+    \vspace{-0.05cm}
+    \centering
+    \includegraphics[width=1.82cm,height=2.39cm,clip,trim=0 50mm 0 6mm]{头像.png}
+\end{minipage}
+
+% ==================================================
+% 教育背景
+% ==================================================
+\cvsection{教育背景}
+
+\entrytitlethree{西安电子科技大学}{2024.09 -- 2027.06}{通信工程｜硕士（保送）}
+\entrydivider
+\entrytitlethree{北方工业大学}{2020.09 -- 2024.06}{信息安全｜本科}
+\blockgap
+\subtag{求学情况及获取荣誉：}
+本科期间专业排名前 3\%，多次获得奖学金，本科优秀毕业设计；获得全国大学生数学竞赛国家级奖项、全国大学生语文知识竞赛国家级奖项、“创研杯”英语翻译大赛国家级奖项。研究生期间获得学业奖学金，计算机视觉一区论文在投（学生一作）。
+
+% ==================================================
+% 项目经历
+% ==================================================
+\cvsection{项目经历}
+
+\projecttitle{基于 AI Coding Agent 的 TDD 辅助开发流程实践}{2026.03 -- 2026.04}
+
+\subtag{项目描述：}
+本项目源于某互联网厂商限时编码测评场景，重点不在单一业务系统功能实现，而在于探索 AI Coding Agent 在限时需求开发中的工程化使用方法。项目围绕“需求解析—规则约束—测试先行—Agent 实现—回归验证—复盘沉淀”流程，沉淀了一套可复用的 AI 辅助开发方法，用于提升需求理解、代码生成、测试验证和经验复用的稳定性。
+
+\blockgap
+\subtag{涉及技术：}
+Java、TDD、JUnit、AI Coding Agent、Prompt Engineering、Rules / Workflows、MCP、Export、Git
+
+\blockgap
+\subtag{工作内容：}
+\begin{itemize}
+    \item 针对限时编码任务中 AI 直接生成代码容易遗漏需求、测试不稳定的问题，先将需求文档拆解为功能目标、边界条件、异常场景和验收标准，再引导 Agent 分阶段完成开发任务。
+    \item 引入 TDD 思路，优先生成核心流程与异常场景测试，用测试结果约束 Agent 的实现方向；基于复盘对比，首轮测试通过率由约 40\% 提升至约 80\%。
+    \item 通过 Rules / Workflows 固化项目规范、接口约束、测试优先级、禁止硬编码、修改后回归验证等要求，减少重复提示和上下文遗漏，平均交互轮次降低约 30\%。
+    \item 在开发过程中采用“小步生成—失败分析—定向修复—回归验证”的迭代方式，避免 Agent 大范围改动导致的问题扩散，重复修复次数减少约 40\%。
+    \item 学习并总结 MCP 的工具接入思想，理解 Agent 通过工具调用读取文档、检索代码、执行测试和获取外部上下文的基本流程，为后续扩展自动化开发链路做准备。
+    \item 使用 Export 对高质量 Prompt、规则配置、测试模板、失败案例和关键排障过程进行结构化沉淀，累计整理 10+ 条有效 Prompt、4 类流程模板和 8 个典型失败案例，形成可复用的 AI 辅助开发复盘资产。
+\end{itemize}
+\entrydivider
+
+\projecttitle{睿思校园活动预约平台}{2025.11 -- 2026.02}
+
+\subtag{项目描述：}
+本项目面向校内论坛活动发布与报名预约场景，针对传统帖子通知、评论接龙和表格报名在名额统计、重复预约、热门活动集中访问等方面的不足，设计并实现校园活动预约模块。项目支持活动发布、名额预约、取消候补、预约记录查询、后台审核与通知提醒，并以“校园歌手大赛”限量预约场景为核心案例，对查询性能、名额一致性和高并发预约流程进行优化。
+
+\blockgap
+\subtag{涉及技术：}
+Spring Boot、MyBatis-Plus、MySQL、Redis、RabbitMQ、Lua、JWT、JMeter、Git
+
+\blockgap
+\subtag{工作内容：}
+\begin{itemize}
+    \item 负责活动预约核心模块设计与开发，抽象活动、预约记录、名额库存、活动状态等核心模型，基于状态机约束活动发布、预约中、已结束、已取消等状态流转。
+    \item 基于 MySQL 事务与唯一索引 \texttt{uk\_activity\_user(activity\_id, user\_id)} 实现预约幂等，解决用户重复点击、重复提交和并发重复预约问题，保证同一用户对同一活动只能成功预约一次。
+    \item 针对活动列表、我的预约、后台预约名单等高频查询场景设计联合索引，并结合 Explain 分析执行计划，优化回表和深分页问题；在 5 万活动、30 万预约模拟数据下，列表接口 P95 由约 420ms 优化至 90ms 内。
+    \item 针对热门活动详情页访问集中的问题，引入 Redis 缓存活动详情与剩余名额，采用 Cache Aside、空值缓存、随机过期时间和热点 Key 重建策略，缓存命中率约 85\%，数据库查询量下降约 70\%。
+    \item 针对校园歌手大赛等限量预约场景，采用 Redis Lua 脚本原子完成名额校验、重复预约判断与库存预扣，结合 RabbitMQ 异步落库削峰，300 并发压测下预约接口 P95 由约 900ms 降至 160ms，且未出现超卖。
+    \item 设计 MQ 消息去重与异常补偿机制，通过 MySQL 唯一索引、消息去重表、失败重试和死信队列保证预约消息可靠消费，并使用 JMeter 对核心接口进行压测与复盘。
+\end{itemize}
+\entrydivider
+
+\newpage
+\projecttitle{基于 Java 的高校院系人员与教务管理系统（本科优秀毕业设计）}{2024.11 -- 2025.05}
+
+\subtag{项目描述：}
+本项目为本科优秀毕业设计，面向高校院系人员、课程与教务信息管理场景，采用前后端分离架构实现基础数据维护、权限管理、统计报表与后台运维能力。项目重点用于实践管理系统开发流程、前后端联调、操作审计、事务一致性与 Docker 化部署。
+
+\blockgap
+\subtag{涉及技术：}
+Spring Boot、MyBatis-Plus、MySQL、Spring AOP、ThreadLocal、Vue3、Vite、Element Plus、Axios、ECharts、Docker
+
+\blockgap
+\subtag{工作内容：}
+\begin{itemize}
+    \item 基于 Spring Boot 与 MyBatis-Plus 完成人员、院系、课程、教务信息等后台管理模块开发，并使用 Vue3、Vite、Element Plus 搭建管理端页面，完成表单校验、分页查询、条件筛选与前后端联调。
+    \item 基于自定义注解与 Spring AOP 实现管理员操作日志的非侵入式记录，结合 ThreadLocal 传递当前登录用户上下文，记录操作人、请求接口、业务模块、执行结果与耗时等审计信息。
+    \item 在院系、人员、课程等多表联动更新场景中使用 \texttt{@Transactional} 保证事务一致性，避免部分更新成功导致的状态异常，并对异常捕获、事务失效等问题进行复盘。
+    \item 使用 ECharts 对院系人数、课程分布、教务统计等数据进行可视化展示，并基于 Docker 完成后端服务、MySQL 与前端静态资源的部署，项目最终获评本科优秀毕业设计。
+\end{itemize}
+
+% ==================================================
+% 专业技能
+% ==================================================
+\cvsection{专业技能}
+
+\begin{itemize}
+    \item \textbf{Java 基础与并发：}熟悉 JavaSE、面向对象、集合、异常处理、I/O 等基础内容，理解线程池核心参数、任务执行流程、拒绝策略及常见并发安全问题。
+    \item \textbf{后端开发：}熟悉 Spring、SpringMVC、SpringBoot、MyBatis-Plus 等主流框架，理解 IOC、AOP、事务传播与常见事务失效场景，能够完成 RESTful 接口设计、全局异常处理与后端模块开发。
+    \item \textbf{MySQL 数据库：}熟悉 MySQL 表结构设计、事务隔离级别与索引优化，理解 InnoDB B+ 树索引、聚簇/非聚簇索引、覆盖索引、回表、最左匹配原则，能够结合 Explain 分析慢 SQL、索引失效与深分页问题。
+    \item \textbf{Redis 与消息队列：}熟悉 Redis 常用数据结构、缓存穿透/击穿/雪崩、缓存一致性、热点 Key 与 Lua 原子操作等场景；了解 RabbitMQ 在异步解耦、削峰填谷、可靠投递、重复消费与死信队列中的应用。
+    \item \textbf{JVM 与问题排查：}了解 JVM 内存模型、堆/栈内存溢出、GC 基本机制与常见 JVM 参数，能够结合日志、dump 文件、jvisualvm/MAT 等工具分析 OOM、内存泄漏和接口异常等问题。
+    \item \textbf{前后端联调：}了解 Vue3、Vite、Element Plus、Axios、ECharts 等前端技术，能够基于后台管理模板完成表格、表单、分页、图表展示及前后端接口联调。
+    \item \textbf{部署与开发工具：}熟悉 Linux 常用命令与基本运维操作，掌握 Docker、Docker Compose 的基本使用，能够完成项目容器化部署；熟练使用 Maven、Git、Postman/Apifox、JMeter 等开发与测试工具。
+    \item \textbf{AI 工具与辅助开发：}熟练使用 ChatGPT、Gemini、OpenClaw 等 AI 工具及常见智能体进行资料查找、查漏补缺、测试设计与开发辅助；具备 AI Coding 实践经验，能够基于需求文档进行任务拆解，并结合 TDD、Rules/Workflows、MCP 与 Export 沉淀可复用开发资产。
+\end{itemize}
+
+% ==================================================
+% 科研经历
+% ==================================================
+\cvsection{科研经历}
+
+\projecttitle{科研论文：病虫害图像识别相关研究}{学生一作，在投}
+\subtag{研究内容：}
+{\RaggedRight 围绕类型重叠条件下的病虫害图像识别问题开展研究，参与模型设计、实验验证与论文撰写工作。相关成果论文《Highly Precise and Efficient Identification Arithmetic for Pests and Diseases Images With Class-Overlap Conditions》已投稿至 Pattern Recognition 期刊（计算机一区），本人为学生一作。\par}
+\entrydivider
+
+\projecttitle{军方研究所科研项目：``星链'' 相关研究}{研一期间}
+\subtag{研究内容：}
+{\RaggedRight 参与军方研究所科研项目，主要负责星链相关课题研究工作，围绕参数估计、目标判断及攻防分析等任务开展研究，在项目过程中提升了问题分析、算法设计及独立完成研究任务的能力。\par}
+\entrydivider
+
+\projecttitle{军方研究所科研项目：通信干扰信号源定位与参数估计}{研二期间}
+\subtag{研究内容：}
+{\RaggedRight 参与通信干扰信号源定位相关科研项目，主要负责干扰类型识别、信号源定位及干扰参数估计等工作，通过团队协作完成课题任务，积累了算法分析、方案设计及科研协同推进经验。\par}
+
+% ==================================================
+% 自我评价
+% ==================================================
+\cvsection{自我评价}
+
+\noindent 本人具备较强的自主学习、任务推进与工程实践能力，曾获得多项国家级学科竞赛奖项，多次获得奖学金，独立完成科研论文撰写与本科优秀毕业设计，并在导师课题组中协助师兄推进军方研究所项目相关工作。求职方向聚焦 Java 后端开发，关注工程化落地与新技术应用，能够结合项目实践持续学习 MySQL、Redis、MQ、JVM、AI Coding 等后端进阶能力，适应团队协作与快速迭代的开发节奏。
+
+\end{document}

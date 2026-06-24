@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KEYENCE | 智能自动化销售体验与CS技术视野</title>
+    <meta name="description" content="展示基恩士（Keyence）核心自动化产品与计算机科学（CS）技术深度，展现未来技术销售工程师的技术洞察与沟通价值。">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="dark-theme">
+    <!-- Navigation Bar -->
+    <header class="main-header">
+        <div class="header-container">
+            <a href="#" class="logo">
+                <span class="brand-keyence">KEYENCE</span>
+                <span class="brand-divider">/</span>
+                <span class="brand-sub">万众举 · 技术型销售探索</span>
+            </a>
+            <nav class="nav-menu">
+                <a href="#hero" class="nav-link active">概览</a>
+                <a href="#products" class="nav-link">旗舰产品</a>
+                <a href="#simulator" class="nav-link">交互演示</a>
+                <a href="#synergy" class="nav-link">技术销售融合</a>
+                <a href="#resume" class="nav-link">我的简历</a>
+                <a href="#contact" class="btn-contact-nav">联系我</a>
+            </nav>
+            <button class="menu-toggle" aria-label="Toggle Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-bg-glow"></div>
+            <div class="hero-content text-center">
+                <p class="hero-eyebrow fade-in-up">向新而行 · 智造未来</p>
+                <h1 class="hero-title fade-in-up delay-1">
+                    用计算机科学的视野<br>
+                    <span class="gradient-text">重塑工业自动化的销售</span>
+                </h1>
+                <p class="hero-subtitle fade-in-up delay-2">
+                    融合极简工业美学与硬核精密科技。用代码理解设备，用工程逻辑赋能高价值技术咨询销售。
+                </p>
+                <div class="hero-actions fade-in-up delay-3">
+                    <a href="#simulator" class="btn-primary">进入交互实验室</a>
+                    <a href="#products" class="btn-secondary">探索旗舰产品 <span class="arrow">→</span></a>
+                </div>
+            </div>
+            
+            <!-- Scrolling visual element -->
+            <div class="hero-interactive-container fade-in-up delay-4">
+                <div class="device-mockup">
+                    <div class="device-screen">
+                        <!-- Custom vector animation representing laser scanning -->
+                        <div class="laser-scanner-visual">
+                            <div class="scanner-grid"></div>
+                            <div class="scanner-beam"></div>
+                            <div class="scanned-part"></div>
+                            <div class="telemetry-data">
+                                <div class="data-row"><span>SYS.STATUS:</span> <span class="text-green">READY</span></div>
+                                <div class="data-row"><span>MEASURE:</span> <span>0.0000 mm</span></div>
+                                <div class="data-row"><span>Z-AXIS:</span> <span>100% OK</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="scroll-indicator">
+                <span class="mouse-icon">
+                    <span class="wheel"></span>
+                </span>
+                <span class="scroll-text">向下滑动探索</span>
+            </div>
+        </section>
+
+        <!-- Product Showcase Section -->
+        <section id="products" class="products-section">
+            <div class="container">
+                <div class="section-header text-center scroll-reveal">
+                    <h2 class="section-title">基恩士旗舰科技</h2>
+                    <p class="section-subtitle">极致的精度与卓越性能，专为解决工业制造中最苛刻的检测与测量挑战而生。</p>
+                </div>
+
+                <!-- Product 1: CV-X -->
+                <div class="product-showcase scroll-reveal">
+                    <div class="product-visual">
+                        <div class="product-card-bg cvx-bg"></div>
+                        <div class="vision-scan-demo">
+                            <div class="vision-target">
+                                <div class="target-box border-glow"></div>
+                                <div class="target-dot top-left"></div>
+                                <div class="target-dot top-right"></div>
+                                <div class="target-dot bottom-left"></div>
+                                <div class="target-dot bottom-right"></div>
+                            </div>
+                            <!-- Inline SVG for camera icon -->
+                            <svg class="camera-icon-svg" viewBox="0 0 100 100">
+                                <circle cx="50" cy="50" r="30" stroke="#FF5A36" stroke-width="2" fill="none" />
+                                <circle cx="50" cy="50" r="10" fill="#FF5A36" />
+                                <path d="M20 20 h15 M80 20 h-15 M20 80 h15 M80 80 h-15" stroke="#fff" stroke-width="2" fill="none"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-tag">智能机器视觉系统</span>
+                        <h3 class="product-name">CV-X 系列</h3>
+                        <p class="product-desc">
+                            结合了尖端三维模式投影和深度学习算法的智能视觉系统。能够快速完成传统人工无法实现的缺陷检测、高精度定位及条码识别，确保生产线零缺陷运转。
+                        </p>
+                        <div class="cs-conection">
+                            <div class="cs-icon">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg>
+                            </div>
+                            <div class="cs-text">
+                                <strong>技术背景加持：</strong>CV-X 的核心在于图像处理算法与模型提取。作为在计算机视觉一区期刊发表论文的研究生，我能直击算法调试与边缘参数优化的痛点，用工程师的技术语言与客户研发人员高效沟通。
+                            </div>
+                        </div>
+                        <ul class="product-features">
+                            <li>内置三维轮廓检测与高速拍摄算法</li>
+                            <li>自动生成优化算法与交互设定</li>
+                            <li>极简配置，支持多传感器同步联动</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Product 2: LK-G -->
+                <div class="product-showcase reverse scroll-reveal">
+                    <div class="product-visual">
+                        <div class="product-card-bg lkg-bg"></div>
+                        <div class="laser-measure-demo">
+                            <div class="laser-source"></div>
+                            <div class="laser-beam-line"></div>
+                            <div class="laser-target-surface">
+                                <div class="reflection-glow"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-tag">高精度激光位移传感器</span>
+                        <h3 class="product-name">LK-G5000 系列</h3>
+                        <p class="product-desc">
+                            达到微米级（0.005 μm）极速采样的非接触式激光位移传感器。即使在粗糙、透明或反光的复杂表面材质上，亦能保持无与伦比的测量精度与极高的采样率。
+                        </p>
+                        <div class="cs-conection">
+                            <div class="cs-icon">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="9" y1="3" x2="9" y2="21"/><line x1="15" y1="3" x2="15" y2="21"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="3" y1="15" x2="21" y2="15"/></svg>
+                            </div>
+                            <div class="cs-text">
+                                <strong>技术背景加持：</strong>高频数据抓取与实时波形绘制对网络吞吐及底层通信有极高要求。我熟悉网络协议（TCP/IP Socket）和高频多线程数据缓冲机制，可协助客户完成传感器到PLC及中控网络的数据集成。
+                            </div>
+                        </div>
+                        <ul class="product-features">
+                            <li>最高 393 kHz 的极速采样频率</li>
+                            <li>重复精度高达 0.005 μm</li>
+                            <li>不受材质、角度影响的多重反射算法</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Product 3: VHX-7000 -->
+                <div class="product-showcase scroll-reveal">
+                    <div class="product-visual">
+                        <div class="product-card-bg vhx-bg"></div>
+                        <div class="microscope-lens-demo">
+                            <div class="lens-reflection"></div>
+                            <div class="zoom-magnifier">
+                                <div class="pixelated-matrix"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-tag">超高精细度超景深数码显微镜</span>
+                        <h3 class="product-name">VHX-7000N 系列</h3>
+                        <p class="product-desc">
+                            行业卓越的4K数码显微系统，拥有惊人的大景深。将多角度观测、超凡三维拼接成像以及高精度自动测量融为一体，提供实验室级的微观材料失效分析和形貌验证。
+                        </p>
+                        <div class="cs-conection">
+                            <div class="cs-icon">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+                            </div>
+                            <div class="cs-text">
+                                <strong>技术背景加持：</strong>VHX的核心卖点是图像金字塔多聚焦合焦与3D高程合成。基于我图像识别算法开发经验，能清晰深入地剖析其软件算法层面的重构逻辑，用专业理论赢取高校和科研院所客户的学术信任。
+                            </div>
+                        </div>
+                        <ul class="product-features">
+                            <li>4K 高动态范围 CMOS 传感器，画质超凡</li>
+                            <li>多聚焦三维（3D）实时合成与高度量测</li>
+                            <li>AI 智能表面粗糙度和缺陷多维特征分类</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Simulator Section -->
+        <section id="simulator" class="simulator-section">
+            <div class="container">
+                <div class="section-header text-center scroll-reveal">
+                    <h2 class="section-title">基恩士工业应用实验室</h2>
+                    <p class="section-subtitle">通过交互式仿真，亲身体验基恩士前沿产品在工业现场解决的典型测量与检测挑战。</p>
+                </div>
+
+                <div class="simulator-wrapper scroll-reveal">
+                    <!-- Control Panel (Left side) -->
+                    <div class="sim-controls">
+                        <div class="sim-tabs">
+                            <button class="sim-tab-btn active" data-sim="cvx">
+                                <span class="tab-badge">CV-X 应用</span>
+                                <span class="tab-title">芯片引脚与焊点质量检测</span>
+                            </button>
+                            <button class="sim-tab-btn" data-sim="lkg">
+                                <span class="tab-badge">LK-G 应用</span>
+                                <span class="tab-title">锂电池极片厚度在线测定</span>
+                            </button>
+                            <button class="sim-tab-btn" data-sim="vhx">
+                                <span class="tab-badge">VHX 应用</span>
+                                <span class="tab-title">微观焊缝疲劳裂纹三维分析</span>
+                            </button>
+                        </div>
+
+                        <!-- CV-X Controls -->
+                        <div class="sim-panel active" id="panel-cvx">
+                            <h4 class="panel-heading">IC 引脚共面性与焊脚桥接检测</h4>
+                            <p class="panel-intro">
+                                <strong>工业现场挑战：</strong>高速贴片线上，IC引脚细微的弯曲（共面性不良）或焊锡连桥（连锡短路）是肉眼难辨的致命缺陷。
+                                <br><br>
+                                <strong>演示逻辑：</strong>本模拟展示了算法选择与灵敏度阈值对检出率的影响。在最佳设置下，结合AI缺陷提取，能精准定位微米级的桥接和脚位偏移。
+                            </p>
+                            
+                            <div class="param-group">
+                                <label>检测算法模式:</label>
+                                <div class="segmented-control">
+                                    <button class="seg-btn active" data-param="mode" data-val="outline">边缘轮廓定位</button>
+                                    <button class="seg-btn" data-param="mode" data-val="ai">AI 深度学习缺陷分类</button>
+                                </div>
+                            </div>
+                            
+                            <div class="param-group">
+                                <label for="cvx-threshold">判定阈值 (Sensitivity): <span id="val-cvx-threshold">80</span>%</label>
+                                <input type="range" id="cvx-threshold" min="40" max="95" value="80" class="slider">
+                                <small class="help-text">说明：阈值过低会导致漏检，过高会由于反光引起误报警。</small>
+                            </div>
+                            
+                            <button class="btn-action" id="btn-scan-cvx">启动高速线阵扫描</button>
+                            
+                            <div class="sim-stats">
+                                <div class="stat-box">
+                                    <span class="stat-label">图像分析耗时</span>
+                                    <span class="stat-val text-orange">0.024s</span>
+                                </div>
+                                <div class="stat-box">
+                                    <span class="stat-label">综合质检结果</span>
+                                    <span class="stat-val text-green" id="cvx-verdict">PASS</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- LK-G Controls -->
+                        <div class="sim-panel" id="panel-lkg">
+                            <h4 class="panel-heading">锂电池极片厚度在线双向对射检测</h4>
+                            <p class="panel-intro">
+                                <strong>工业现场挑战：</strong>锂电池极片涂布厚度的均匀性直接决定电池的充放电安全。在高速传输带上，极片会上下剧烈抖动，这会导致单传感器测距完全失效。
+                                <br><br>
+                                <strong>演示逻辑：</strong>点击“模拟突入缺陷”并调整幅值，体验基恩士双传感器对射对冲算法（$T = 间距 - (A+B)$）消除抖动，以及采样频率对微观缺陷捕捉精度的决定性作用。
+                            </p>
+                            
+                            <div class="param-group">
+                                <label>传感器工作模式:</label>
+                                <div class="segmented-control">
+                                    <button class="seg-btn" data-param="mode" data-val="single">单传感器测距 (受抖动干扰)</button>
+                                    <button class="seg-btn active" data-param="mode" data-val="dual">双头差分测厚 (对冲消除抖动)</button>
+                                </div>
+                            </div>
+
+                            <div class="param-group">
+                                <label>采样频率 (Sampling Speed):</label>
+                                <div class="segmented-control">
+                                    <button class="seg-btn active" data-param="freq" data-val="50">50 kHz (普通点位)</button>
+                                    <button class="seg-btn" data-param="freq" data-val="393">393 kHz (超高速微观描绘)</button>
+                                </div>
+                            </div>
+
+                            <div class="param-group">
+                                <label for="lkg-amplitude">设定极片表面隆起缺陷厚度 (μm):</label>
+                                <input type="range" id="lkg-amplitude" min="5" max="50" value="15" class="slider">
+                            </div>
+                            
+                            <button class="btn-action" id="btn-scan-lkg">模拟引入极片厚度缺陷</button>
+                            
+                            <div class="sim-stats">
+                                <div class="stat-box">
+                                    <span class="stat-label">重复精度</span>
+                                    <span class="stat-val">0.005 μm</span>
+                                </div>
+                                <div class="stat-box">
+                                    <span class="stat-label">实时测厚读数</span>
+                                    <span class="stat-val text-orange" id="lkg-current-val">0.000 μm</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- VHX Controls -->
+                        <div class="sim-panel" id="panel-vhx">
+                            <h4 class="panel-heading">汽车底盘焊缝疲劳微裂纹三维深度重构</h4>
+                            <p class="panel-intro">
+                                <strong>工业现场挑战：</strong>传统光学显微镜在高倍率下景深极窄，导致凹凸不平的裂纹表面大部分模糊不清，且无法量化裂纹的真实深度。
+                                <br><br>
+                                <strong>演示逻辑：</strong>拖动焦平面滑块，可看到镜头沿Z轴进给时各层聚焦的改变。点击“一键拼合”，系统通过图像融合技术实现“超景深合焦”，并重构3D高程热力图进行深度量测。
+                            </p>
+                            
+                            <div class="param-group">
+                                <label for="vhx-focus">手动焦距调整 (Z-Axis Lens Focus): <span id="val-vhx-focus">50</span>%</label>
+                                <input type="range" id="vhx-focus" min="0" max="100" value="50" class="slider">
+                            </div>
+                            
+                            <div class="param-group">
+                                <label>视图显示模式:</label>
+                                <div class="segmented-control">
+                                    <button class="seg-btn active" data-param="render" data-val="color">真彩色 4K 合焦图</button>
+                                    <button class="seg-btn" data-param="render" data-val="3d">3D 表面高程重构</button>
+                                </div>
+                            </div>
+                            
+                            <button class="btn-action" id="btn-scan-vhx">执行 3D 超景深实时复原</button>
+                            
+                            <div class="sim-stats">
+                                <div class="stat-box">
+                                    <span class="stat-label">测量结果</span>
+                                    <span class="stat-val text-orange" id="vhx-result-text">全焦超清晰</span>
+                                </div>
+                                <div class="stat-box">
+                                    <span class="stat-label">最大裂纹深度</span>
+                                    <span class="stat-val">24.5 μm</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Visual Workspace (Right side) -->
+                    <div class="sim-viewer">
+                        <!-- Canvas / Render Container -->
+                        <div class="viewer-container">
+                            <canvas id="sim-canvas"></canvas>
+                            <div class="viewer-overlay">
+                                <div class="scan-laser-line"></div>
+                                <div class="hud-status">
+                                    <span class="hud-dot pulsing"></span>
+                                    <span class="hud-text">仿真实验室模式</span>
+                                </div>
+                                <div class="crosshair-icon"></div>
+                            </div>
+                        </div>
+                        <div class="viewer-footer">
+                            <div class="status-indicator">
+                                <span class="label">当前传感器动作:</span>
+                                <span class="value" id="sim-status-text">系统就绪，等待扫描。</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CS + Sales Synergy Section -->
+        <section id="synergy" class="synergy-section">
+            <div class="container">
+                <div class="section-header text-center scroll-reveal">
+                    <h2 class="section-title">为什么计算机科学背景<br>是基恩士销售的“催化剂”？</h2>
+                    <p class="section-subtitle">打破传统销售天花板，用代码和系统工程思维为客户量身定制自动化之梯。</p>
+                </div>
+
+                <div class="synergy-grid">
+                    <!-- Card 1 -->
+                    <div class="synergy-card scroll-reveal">
+                        <div class="card-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">1. 用工程逻辑诊断系统</h3>
+                        <p class="card-text">
+                            工控集成不仅是硬件选型，更是协议互通和网络部署。我的CS训练使我熟知 Modbus, EtherNet/IP, TCP/IP 等工业通信协议，能帮助客户的技术人员将基恩士设备无缝嵌入他们的中央服务器和MES。
+                        </p>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="synergy-card scroll-reveal">
+                        <div class="card-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">2. 无障碍解答高阶算法</h3>
+                        <p class="card-text">
+                            基恩士的核心产品如CV-X大量采用三维重建、形态学滤波和人工智能算法。作为一名能编写这些底层逻辑的硕士生，在面对客户的图像算法工程师时，我能用极具说服力的“黑话”阐明产品算力优势，瞬间博得技术信任。
+                        </p>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="synergy-card scroll-reveal">
+                        <div class="card-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/>
+                                <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+                                <line x1="12" y1="22.08" x2="12" y2="12"/>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">3. 高效的“软件调试”思维</h3>
+                        <p class="card-text">
+                            在客户现场，传感器调试本质上就是寻找“BUG”的过程。计算机科学培养了极其严密的除错与边界测试思维，使我在进行现场测试与方案优化时，能够有条不紊地排查环境变量、光照误差和通信冲突。
+                        </p>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="synergy-card scroll-reveal">
+                        <div class="card-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">4. 极客热忱与销售热情</h3>
+                        <p class="card-text">
+                            极客精神追求用最优架构解决棘手难题；而顶尖的销售逻辑则是用最优的产品组合来降本增效。用对精密科技的极客热爱，去驱动面对制造业客户的高附加值销售服务，正是我的核心竞争力。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Resume / About Section -->
+        <section id="resume" class="resume-section">
+            <div class="container">
+                <div class="resume-container scroll-reveal">
+                    <div class="resume-sidebar">
+                        <div class="candidate-avatar">
+                            <img src="头像.png" alt="万众举的头像" class="avatar-image">
+                        </div>
+                        <h3 class="candidate-name">万众举</h3>
+                        <p class="candidate-tagline">西安电子科技大学 · 通信工程硕士</p>
+                        
+                        <div class="contact-quick">
+                            <div class="quick-item">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                                <span>wanzhongju@gmail.com</span>
+                            </div>
+                            <div class="quick-item">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+                                <span>177-9579-8861</span>
+                            </div>
+                            <div class="quick-item">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                                <span>西安 / 北京 / 深圳</span>
+                            </div>
+                        </div>
+
+                        <div class="resume-actions">
+                            <a href="./万众举_17795798861.pdf" download class="btn-primary btn-full">下载我的详细简历 (PDF)</a>
+                        </div>
+                    </div>
+
+                    <div class="resume-main">
+                        <div class="resume-block">
+                            <h4 class="resume-title">教育背景</h4>
+                            <div class="timeline-item">
+                                <div class="timeline-meta">
+                                    <span class="timeline-date">2024.09 - 2027.06</span>
+                                    <span class="timeline-org">西安电子科技大学</span>
+                                </div>
+                                <div class="timeline-content">
+                                    <h5 class="timeline-heading">通信工程 (工学硕士 · 免试保送)</h5>
+                                    <p class="timeline-desc">
+                                        主攻计算机视觉、图像识别及目标估计算法。期间获得学业奖学金。
+                                        <br>
+                                        <strong>科研突出成果：</strong>以学生第一作者身份在投计算机视觉一区期刊论文《Highly Precise and Efficient Identification Arithmetic for Pests and Diseases Images With Class-Overlap Conditions》（《类型重叠条件下高精高效病虫害图像识别算法研究》）。
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-meta">
+                                    <span class="timeline-date">2020.09 - 2024.06</span>
+                                    <span class="timeline-org">北方工业大学</span>
+                                </div>
+                                <div class="timeline-content">
+                                    <h5 class="timeline-heading">信息安全 (工学学士)</h5>
+                                    <p class="timeline-desc">
+                                        <strong>学业荣誉：</strong>专业排名前 3%，多次获得奖学金，荣获“本科优秀毕业设计”。
+                                        <br>
+                                        <strong>学科竞赛：</strong>荣获全国大学生数学竞赛国家级奖项、全国大学生语文知识竞赛国家级奖项、“创研杯”英语翻译大赛国家级奖项。
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="resume-block">
+                            <h4 class="resume-title">核心科研与项目经历</h4>
+                            
+                            <div class="timeline-item">
+                                <div class="timeline-meta">
+                                    <span class="timeline-date">研究生科研</span>
+                                    <span class="timeline-org">军方研究所合作项目</span>
+                                </div>
+                                <div class="timeline-content">
+                                    <h5 class="timeline-heading">“星链”课题研究及干扰信号源定位参数估计 (核心算法研发)</h5>
+                                    <p class="timeline-desc">
+                                        参与研一、研二期间军方研究所重点项目。围绕星链目标参数估计、干扰类型识别及信号源定位开展攻关。负责干扰定位算法设计与仿真，有效提升了团队对复杂干扰参数的估计精度，锻炼了极其深厚的数学建模与抗压排错能力。
+                                    </p>
+                                    <span class="skill-tag">参数估计</span><span class="skill-tag">信号源定位</span><span class="skill-tag">算法仿真</span><span class="skill-tag">军工级标准</span>
+                                </div>
+                            </div>
+
+                            <div class="timeline-item">
+                                <div class="timeline-meta">
+                                    <span class="timeline-date">2025.11 - 2026.02</span>
+                                    <span class="timeline-org">独立系统开发</span>
+                                </div>
+                                <div class="timeline-content">
+                                    <h5 class="timeline-heading">睿思校园活动预约高并发平台</h5>
+                                    <p class="timeline-desc">
+                                        针对限量预约高并发访问场景设计的预约系统。采用 Redis Lua 脚本实现名额原子扣减与防重复预约逻辑，结合 RabbitMQ 消息队列异步落库削峰，并设计联合索引优化 MySQL 回表深分页问题。在 300 并发压测下，使核心接口响应时间由 900ms 降至 160ms，且保证库存零超卖。
+                                    </p>
+                                    <span class="skill-tag">Spring Boot</span><span class="skill-tag">Redis Lua</span><span class="skill-tag">RabbitMQ</span><span class="skill-tag">MySQL 调优</span>
+                                </div>
+                            </div>
+
+                            <div class="timeline-item">
+                                <div class="timeline-meta">
+                                    <span class="timeline-date">2024.11 - 2025.05</span>
+                                    <span class="timeline-org">本科优秀毕业设计</span>
+                                </div>
+                                <div class="timeline-content">
+                                    <h5 class="timeline-heading">高校院系人员与教务管理系统 (Vue3 + Spring Boot 全栈)</h5>
+                                    <p class="timeline-desc">
+                                        独立设计研发的前后端分离教务系统。使用 Spring AOP 结合 ThreadLocal 构建非侵入式操作审计日志；使用 @Transactional 保证复杂院系联动更新事务一致性；并采用 Vue3 + Element Plus 实现前端交互与 ECharts 统计看板，最终获评院系优秀毕业设计。
+                                    </p>
+                                    <span class="skill-tag">Spring AOP</span><span class="skill-tag">Vue3</span><span class="skill-tag">ECharts</span><span class="skill-tag">Docker</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="resume-block">
+                            <h4 class="resume-title">专业技能储备</h4>
+                            <div class="resume-skills-grid">
+                                <div class="skill-card">
+                                    <h5>图像算法与数学素养</h5>
+                                    <p>熟悉计算机视觉模型部署、多维形态学滤波及图像处理算法。斩获数学竞赛全国奖项，算法及数据逻辑理解深刻，适应对硬核自动化产品的快速学习。</p>
+                                </div>
+                                <div class="skill-card">
+                                    <h5>系统架构与工控协议</h5>
+                                    <p>熟悉 Java 后端、Spring 事务框架，理解多线程、Redis缓存架构与消息队列，具备出色的工程实现力及排障（Debug）直觉，易于上手工业网络与PLC集成。</p>
+                                </div>
+                                <div class="skill-card">
+                                    <h5>顾问化沟通与韧性</h5>
+                                    <p>保送名校通信硕士、代表项目组与军方合作方技术交底。具备敏锐的逻辑表达与倾听能力，能够熟练将复杂的“客户问题”转化为“可实现的技术指标”。</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="container text-center">
+                <div class="section-header scroll-reveal">
+                    <h2 class="section-title">与我取得联系</h2>
+                    <p class="section-subtitle">期待能为您带来不一样的工业智能销售新面貌。随时联系我，开启预约面试或进一步技术沟通！</p>
+                </div>
+                
+                <div class="contact-buttons-container scroll-reveal">
+                    <a href="tel:17795798861" class="btn-primary contact-btn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="btn-icon">
+                            <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/>
+                        </svg>
+                        电话联系我：177-9579-8861
+                    </a>
+                    
+                    <a href="mailto:wanzhongju@gmail.com" class="btn-secondary contact-btn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="btn-icon">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                            <polyline points="22,6 12,13 2,6"/>
+                        </svg>
+                        发送邮件：wanzhongju@gmail.com
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-col">
+                    <h5>基恩士科技秀</h5>
+                    <p>融合极简美学与工业精密逻辑的前端展示网页，致力于展示技术赋能销售的无限价值。</p>
+                </div>
+                <div class="footer-col">
+                    <h5>快速链接</h5>
+                    <ul>
+                        <li><a href="#hero">产品概览</a></li>
+                        <li><a href="#simulator">在线实验室</a></li>
+                        <li><a href="#synergy">技术销售融合</a></li>
+                        <li><a href="#resume">浏览简历</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h5>致谢与启发</h5>
+                    <p>产品介绍与技术逻辑基于基恩士官方公开文档。本页面作为万众举应聘基恩士销售岗位之作品展示。</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 KEYENCE × CS Sales Vision Presentation. Designed for recruiters to discover coding and engineering excellence.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
